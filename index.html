@@ -226,6 +226,74 @@ svg .p1{fill:var(--p1)}svg .p2{fill:var(--p2)}svg .p3{fill:var(--p3)}svg .pa{fil
   .card-title{font-size:1.15rem}
   .prompt-mark{padding-left:.7rem}
 }
+
+/* diary, lists, stats, account */
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:var(--p0)}
+.poster.real .poster-i{display:none}
+.poster.mini{width:56px;aspect-ratio:9/13}
+.poster.mini .poster-i{width:1.3rem;height:1.3rem;font-size:.8rem}
+.act:disabled{opacity:.35;cursor:not-allowed}
+.act:disabled:hover{border-color:var(--line)}
+.tag.w{border-color:var(--accent);color:var(--ink)}
+.entries{list-style:none;margin:0 0 1rem;padding:0;border-top:1.5px solid var(--ink);border-left:1.5px solid var(--ink);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr))}
+.entry{display:grid;grid-template-columns:56px minmax(0,1fr);gap:1rem;padding:1rem;background:var(--panel);border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);max-width:none}
+.entry .card-title{font-size:1.2rem}
+.entry .yr{font-family:var(--font-body);font-size:.9rem;font-weight:400}
+.entry .why{margin-bottom:.6rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.h2.mh{margin:2rem 0 .75rem;font-size:1.35rem}
+.lst{border:1.5px solid var(--ink);background:var(--panel);margin:0 0 1rem;max-width:none}
+.lst>summary{cursor:pointer;padding:.85rem 1rem;font-family:var(--font-pixel);font-weight:600;font-size:1.25rem;display:flex;gap:.8rem;align-items:baseline;flex-wrap:wrap}
+.lst>summary .muted{font:400 .85rem var(--font-body)}
+.lst[open]>summary{border-bottom:1px solid var(--line)}
+.lst-d{margin:.7rem 1rem 0}
+.lst-items{list-style:none;margin:0;padding:0}
+.lst-items li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:.8rem;align-items:center;padding:.7rem 1rem;border-bottom:1px solid var(--line);max-width:none}
+.lst-t{overflow-wrap:anywhere}
+.lst>p{margin:.8rem 1rem}
+.lst-a{padding:.8rem 1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border-top:1.5px solid var(--ink);border-left:1.5px solid var(--ink);margin-bottom:1rem}
+.stat{padding:1rem;background:var(--panel);border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.stat-n{font-family:var(--font-pixel);font-weight:700;font-size:2.2rem;line-height:1}
+.stat-l{color:var(--ink2);font-size:.85rem;margin-top:.3rem}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 2.5rem}
+.stat-grid .h2{margin:1.5rem 0 .75rem}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.bars li{display:grid;grid-template-columns:5.5rem minmax(0,1fr) 2.2rem;gap:.6rem;align-items:center;max-width:none;font-size:.88rem}
+.bl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink2)}
+.bt{display:block;height:.9rem;background:var(--p0);border:1px solid var(--line)}
+.bt i{display:block;height:100%;background:var(--accent)}
+.bn{text-align:right;font-variant-numeric:tabular-nums}
+.fav{padding-left:1.2rem}
+.panel{border:1.5px solid var(--ink);background:var(--panel);padding:1.25rem;max-width:520px;margin-bottom:1rem}
+.panel .seg{margin-bottom:1rem}
+.panel p{margin:0 0 .8rem}
+.fld{display:grid;gap:.3rem;margin:0 0 1rem;font-weight:600;font-size:.9rem}
+.fld input:not([type=range]):not([type=checkbox]),.fld textarea,.inline-form input:not([type=file]),.imp select{font:400 1rem var(--font-body);color:var(--ink);background:var(--raise);border:1.5px solid var(--ink);padding:.6rem .7rem;width:100%;min-width:0}
+.fld textarea{resize:vertical}
+.fld input[type=range]{width:100%;accent-color:var(--accent)}
+.chk-row{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.chk{display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;font-weight:500}
+.chk input{width:1.1rem;height:1.1rem;accent-color:var(--accent)}
+.err{border-left:5px solid #C62828;background:var(--raise);padding:.6rem .8rem;margin:0 0 1rem;outline:none}
+.inline-form{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:.8rem 0}
+.inline-form input:not([type=file]){flex:1 1 200px;width:auto}
+.imp{max-width:640px}
+.imp select{width:auto}
+.imp input[type=file]{flex:1 1 220px;max-width:100%}
+dialog#dlg{border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:1.4rem;width:min(92vw,520px);max-height:90vh;overflow:auto;box-shadow:8px 8px 0 var(--accent)}
+dialog#dlg::backdrop{background:rgba(0,0,0,.55)}
+.dlg-t{font-family:var(--font-pixel);font-weight:700;font-size:1.6rem;line-height:1.1;margin:0 0 .3rem}
+.dlg-sub{margin:0 0 1.1rem;color:var(--ink2);overflow-wrap:anywhere}
+.pick{list-style:none;margin:0 0 .5rem;padding:0;max-height:36vh;overflow:auto}
+.pick li{padding:.35rem 0;border-bottom:1px solid var(--line)}
+@media (max-width:480px){
+  .entry{grid-template-columns:48px minmax(0,1fr);gap:.8rem;padding:.85rem}
+  .poster.mini{width:48px}
+  .lst-items li{grid-template-columns:48px minmax(0,1fr)}
+  .lst-items li .actions{grid-column:1/-1}
+  .bars li{grid-template-columns:4.2rem minmax(0,1fr) 2rem}
+}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
@@ -244,6 +312,10 @@ svg .p1{fill:var(--p1)}svg .p2{fill:var(--p2)}svg .p3{fill:var(--p3)}svg .pa{fil
       <a href="#/about" data-nav="/about">About</a>
       <a href="#/privacy" data-nav="/privacy">Privacy policy</a>
       <a href="#/watchlist" data-nav="/watchlist">Watchlist <span class="count" id="wl-count" hidden>0</span></a>
+      <a href="#/diary" data-nav="/diary">Diary</a>
+      <a href="#/lists" data-nav="/lists">Lists</a>
+      <a href="#/stats" data-nav="/stats">Stats</a>
+      <a href="#/account" data-nav="/account" id="acct-link">Sign in</a>
       <button type="button" class="icon-btn" id="theme-btn" data-action="theme" aria-label="Switch theme">
         <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="1" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="1" width="7" height="14" fill="currentColor"/></svg>
       </button>
@@ -263,12 +335,16 @@ svg .p1{fill:var(--p1)}svg .p2{fill:var(--p2)}svg .p3{fill:var(--p3)}svg .pa{fil
       <a href="#/about" data-nav="/about">About</a>
       <a href="#/privacy" data-nav="/privacy">Privacy policy</a>
       <a href="#/watchlist" data-nav="/watchlist">Watchlist</a>
+      <a href="#/diary" data-nav="/diary">Diary</a>
+      <a href="#/lists" data-nav="/lists">Lists</a>
+      <a href="#/stats" data-nav="/stats">Stats</a>
       <a href="mailto:hello@example.com?subject=FilmFinder%20feedback">Contact</a>
       <button type="button" data-action="to-top">Back to top</button>
     </nav>
   </div>
 </footer>
 
+<dialog id="dlg" aria-label="Dialog"></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <div id="live" class="sr-only" role="status" aria-live="polite"></div>
 <noscript><p style="padding:1rem">FilmFinder needs JavaScript to find movies. Please turn it on and reload.</p></noscript>
@@ -492,7 +568,8 @@ function cleanStored(a){
     const y=Number(x.year);
     return {title:String(x.title).slice(0,90),year:(x.year!=null&&Number.isFinite(y)&&y>1880)?Math.round(y):null,type:x.type==="tv"?"tv":"movie",
       genres:Array.isArray(x.genres)?x.genres.filter(g=>typeof g==="string").slice(0,3):[],
-      why:typeof x.why==="string"?x.why.slice(0,220):"",match:Math.min(99,Math.max(50,Math.round(Number(x.match)||70)))};
+      why:typeof x.why==="string"?x.why.slice(0,220):"",match:Math.min(99,Math.max(50,Math.round(Number(x.match)||70))),
+      u:Number(x.u)>0?Math.round(Number(x.u)):0};
   });
 }
 const S={
@@ -624,12 +701,15 @@ function cardHTML(it,mode){
   const saveBtn=mode==="watch"
     ?'<button type="button" class="act rm" data-action="toggle-save" data-id="'+esc(id)+'">Remove</button>'
     :'<button type="button" class="act save'+(saved?" on":"")+'" data-action="toggle-save" data-id="'+esc(id)+'" aria-pressed="'+saved+'">'+(saved?"Saved":"Save")+'</button>';
-  return '<li class="card"><div class="poster" aria-hidden="true">'+posterSVG(id)+'<span class="poster-i">'+esc(ch)+'</span></div><div>'
+  const le=lastEntry(it);
+  return '<li class="card"><div class="poster" data-t="'+esc(it.title)+'" data-y="'+(it.year||"")+'" data-k="'+it.type+'" aria-hidden="true">'+posterSVG(id)+'<span class="poster-i">'+esc(ch)+'</span></div><div>'
     +'<h3 class="card-title">'+esc(it.title)+'</h3>'
-    +'<div class="tags">'+(it.year?'<span class="tag k">'+it.year+'</span>':'')+'<span class="tag k">'+(it.type==="tv"?"TV series":"Movie")+'</span>'+it.genres.map(g=>'<span class="tag">'+esc(g)+'</span>').join("")+'</div>'
+    +'<div class="tags">'+(it.year?'<span class="tag k">'+it.year+'</span>':'')+'<span class="tag k">'+(it.type==="tv"?"TV series":"Movie")+'</span>'+it.genres.map(g=>'<span class="tag">'+esc(g)+'</span>').join("")+(le?'<span class="tag w">Watched'+(le.rating?' '+stars(le.rating):'')+(le.liked?' \u2665':'')+'</span>':'')+'</div>'
     +(it.why?'<p class="why">'+esc(it.why)+'</p>':'')
     +(mode==="watch"?'':meter(it.match))
     +'<div class="actions">'+saveBtn
+    +'<button type="button" class="act" data-action="log" data-id="'+esc(id)+'">'+(le?'Log again':'Log')+'</button>'
+    +'<button type="button" class="act" data-action="addlist" data-id="'+esc(id)+'">List</button>'
     +'<button type="button" class="act" data-action="similar" data-id="'+esc(id)+'">More like this</button>'
     +'<a class="act" href="https://www.youtube.com/results?search_query='+q1+'" target="_blank" rel="noopener noreferrer">Trailer</a>'
     +'<a class="act" href="https://www.google.com/search?q='+q2+'" target="_blank" rel="noopener noreferrer">Where to watch</a>'
@@ -719,7 +799,11 @@ const ROUTES={
   "/":{title:BRAND+" - Find Movies You'll Love",html:homeHTML},
   "/about":{title:"About "+BRAND+" - AI-Powered Movie Recommendations",html:aboutHTML},
   "/privacy":{title:"Privacy Policy | "+BRAND,html:privacyHTML},
-  "/watchlist":{title:"Watchlist | "+BRAND,html:watchHTML}
+  "/watchlist":{title:"Watchlist | "+BRAND,html:watchHTML},
+  "/diary":{title:"Diary | "+BRAND,html:diaryHTML},
+  "/lists":{title:"Lists | "+BRAND,html:listsHTML},
+  "/stats":{title:"Stats | "+BRAND,html:statsHTML},
+  "/account":{title:"Account | "+BRAND,html:accountHTML}
 };
 let phTimer=0, firstRender=true, silent=false;
 function render(changed){
@@ -727,7 +811,7 @@ function render(changed){
   const r=ROUTES[S.route]||ROUTES["/"];
   document.title=r.title;
   view.innerHTML=r.html();
-  updateNav(); updateCount(); updateStatus();
+  updateNav(); updateCount(); updateStatus(); updateAuthNav(); updateSyncUI(); enhancePosters();
   if(S.route==="/"){ syncClear(); runPlaceholder(); introDone=true; }
   if(changed&&!firstRender){
     try{window.scrollTo(0,0)}catch(e){}
@@ -763,7 +847,7 @@ function updateStatus(){
   el.textContent=S.ai===undefined?"Checking AI...":on?"AI picks on":"Built-in catalog";
 }
 function syncClear(){ const i=$("#q"), c=$("#q-clear"); if(i&&c) c.hidden=!i.value; }
-function renderResults(){ const el=$("#results"); if(el) el.innerHTML=resultsHTML(); }
+function renderResults(){ const el=$("#results"); if(el){ el.innerHTML=resultsHTML(); enhancePosters(); } }
 function renderRecent(){ const el=$("#recent"); if(el) el.innerHTML=recentHTML(); }
 function setProgress(n){ const el=$("#progress"); if(el) el.textContent=n>0?"Found "+n+" pick"+(n===1?"":"s")+"...":"Thinking..."; }
 let liveT=0;
@@ -857,9 +941,9 @@ async function runSearch(qRaw,opts){
 function toggleSave(id){
   const it=find(id); if(!it) return;
   const i=S.watch.findIndex(w=>idOf(w)===id);
-  if(i>-1){ S.watch.splice(i,1); toast("Removed \u201C"+it.title+"\u201D from your watchlist"); }
-  else { S.watch.unshift({title:it.title,year:it.year,type:it.type,genres:it.genres,why:it.why,match:it.match}); toast("Saved \u201C"+it.title+"\u201D to your watchlist"); }
-  store.set("ff:watchlist",S.watch); updateCount();
+  if(i>-1){ S.watch.splice(i,1); S.lib.del[wid(it)]=Date.now(); toast("Removed \u201C"+it.title+"\u201D from your watchlist"); }
+  else { S.watch.unshift({title:it.title,year:it.year,type:it.type,genres:it.genres,why:it.why,match:it.match,u:Date.now()}); toast("Saved \u201C"+it.title+"\u201D to your watchlist"); }
+  store.set("ff:watchlist",S.watch); updateCount(); lib();
   if(S.route==="/watchlist"){ render(false); const h=$("#h1"); if(h) h.focus({preventScroll:true}); }
   else document.querySelectorAll('.act.save').forEach(b=>{
     const on=S.watch.some(w=>idOf(w)===b.dataset.id);
@@ -935,9 +1019,10 @@ document.addEventListener("click",function(e){
     }
     case "copy-results": doCopy(S.similar?S.query:"Picks for \""+S.query+"\"",S.items); break;
     case "copy-watch": doCopy("My watchlist",S.watch); break;
-    case "clear-watch": armed(b,"Click again to confirm",function(){ S.watch=[]; store.set("ff:watchlist",S.watch); updateCount(); render(false); const h=$("#h1"); if(h) h.focus({preventScroll:true}); toast("Watchlist cleared"); }); break;
+    case "clear-watch": armed(b,"Click again to confirm",function(){ S.watch.forEach(w=>{S.lib.del[wid(w)]=Date.now();}); S.watch=[]; lib(); store.set("ff:watchlist",S.watch); updateCount(); render(false); const h=$("#h1"); if(h) h.focus({preventScroll:true}); toast("Watchlist cleared"); }); break;
     case "clear-data": armed(b,"Click again to confirm",function(){
-      ["ff:watchlist","ff:recent","ff:theme","ff:kind"].forEach(store.del);
+      ["ff:watchlist","ff:recent","ff:theme","ff:kind","ff:lib","ff:auth","ff:tmdb"].forEach(store.del);
+      S.lib={diary:[],lists:[],del:{}}; S.auth=null; S.tm={}; updateAuthNav();
       S.watch=[]; S.recent=[]; S.kind="all"; setTheme(null); updateCount(); toast("Saved data cleared from this device");
     }); break;
     case "scroll": {
@@ -948,6 +1033,7 @@ document.addEventListener("click",function(e){
     case "to-top": try{window.scrollTo({top:0,behavior:REDUCED?"auto":"smooth"})}catch(er){} break;
     case "theme": { const n=effectiveTheme()==="dark"?"light":"dark"; setTheme(n); store.set("ff:theme",n); break; }
     case "go": go(b.dataset.to||"/"); break;
+    default: extraAction(b);
   }
 });
 document.addEventListener("submit",function(e){
@@ -969,12 +1055,409 @@ document.addEventListener("keydown",function(e){
 });
 try{ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",updateThemeBtn); }catch(e){}
 
+/* ---------- diary, ratings, lists, stats and accounts (Letterboxd-style) ---------- */
+const newId=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const todayStr=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const stars=r=>!r?"":"★".repeat(Math.floor(r))+(r%1?"½":"");
+const wid=it=>{const n=norm(it.title).replace(/ /g,"_");return (n||"h"+hash(String(it.title)).toString(36))+"-"+(it.year||"")};
+const slim=it=>({title:it.title,year:it.year||null,type:it.type==="tv"?"tv":"movie",genres:(it.genres||[]).slice(0,3),why:it.why||"",match:it.match||70});
+function cleanLib(l){
+  l=l&&typeof l==="object"?l:{};
+  const diary=(Array.isArray(l.diary)?l.diary:[]).filter(x=>x&&typeof x.id==="string"&&typeof x.title==="string").slice(0,5000).map(x=>{
+    const c=cleanStored([x])[0], r=Number(x.rating);
+    return {id:x.id.slice(0,60),title:c.title,year:c.year,type:c.type,genres:c.genres,
+      rating:Number.isFinite(r)?Math.min(5,Math.max(0,Math.round(r*2)/2)):0,liked:!!x.liked,rewatch:!!x.rewatch,
+      review:typeof x.review==="string"?x.review.slice(0,2000):"",date:/^\d{4}-\d{2}-\d{2}$/.test(x.date||"")?x.date:"",u:Number(x.u)||0};
+  });
+  const lists=(Array.isArray(l.lists)?l.lists:[]).filter(x=>x&&typeof x.id==="string"&&typeof x.name==="string"&&x.name.trim()).slice(0,100).map(x=>({
+    id:x.id.slice(0,60),name:x.name.trim().slice(0,80),desc:typeof x.desc==="string"?x.desc.slice(0,300):"",items:cleanStored(x.items),u:Number(x.u)||0}));
+  const del={};
+  if(l.del&&typeof l.del==="object") Object.keys(l.del).slice(0,8000).forEach(k=>{const v=Number(l.del[k]); if(v>0) del[k]=v;});
+  return {diary,lists,del};
+}
+S.lib=cleanLib(store.get("ff:lib",{}));
+S.auth=(function(){const a=store.get("ff:auth",null);return a&&typeof a.token==="string"&&a.user&&typeof a.user.email==="string"?a:null})();
+S.sync="idle"; S.authMode="in"; S.authErr=""; S.authBusy=false; S.openLists={};
+const allKnown=()=>S.items.concat(S.watch,S.lib.diary,[].concat.apply([],S.lib.lists.map(l=>l.items)));
+const findAny=id=>allKnown().find(x=>idOf(x)===id);
+const entriesOf=it=>S.lib.diary.filter(e=>idOf(e)===idOf(it)).sort((a,b)=>(b.date||"").localeCompare(a.date||"")||b.u-a.u);
+const lastEntry=it=>entriesOf(it)[0]||null;
+const lib=()=>{store.set("ff:lib",S.lib); scheduleSync();};
+const refreshData=()=>{ if(["/diary","/lists","/stats","/watchlist"].indexOf(S.route)>-1){ const a=document.activeElement; if(!(a&&a.closest&&a.closest("form,dialog"))) render(false); } };
+
+/* ----- server (optional): works fully offline without it ----- */
+async function api(path,opt){
+  opt=opt||{};
+  const h={}; if(opt.body) h["content-type"]="application/json";
+  if(S.auth&&!opt.noAuth) h.authorization="Bearer "+S.auth.token;
+  let res; try{ res=await fetch(path,{method:opt.method||"GET",headers:h,body:opt.body?JSON.stringify(opt.body):undefined}); }
+  catch(e){ const er=new Error("Can't reach the server. Your data is still saved on this device."); er.status=0; throw er; }
+  let data=null; try{ data=await res.json(); }catch(e){}
+  if(!res.ok){
+    const er=new Error((data&&data.error)||(res.status===404?"Accounts need the Netlify backend, which isn't running here.":"Request failed ("+res.status+").")); er.status=res.status; throw er;
+  }
+  return data||{};
+}
+let syncT=0, syncing=false, syncAgain=false;
+function scheduleSync(){ if(!S.auth) return; clearTimeout(syncT); S.sync="pending"; updateSyncUI(); syncT=setTimeout(syncNow,900); }
+async function syncNow(){
+  if(!S.auth) return;
+  if(syncing){ syncAgain=true; return; }
+  syncing=true; S.sync="syncing"; updateSyncUI();
+  try{
+    const r=await api("/api/library",{method:"PUT",body:{library:{diary:S.lib.diary,lists:S.lib.lists,
+      watch:S.watch.map(w=>Object.assign({},w,{id:wid(w),u:w.u||0})),del:S.lib.del}}});
+    const l=cleanLib(r.library);
+    S.lib=l; store.set("ff:lib",S.lib);
+    S.watch=cleanStored((r.library.watch||[])); store.set("ff:watchlist",S.watch);
+    S.sync="ok"; S.lastSync=Date.now(); updateCount(); refreshData();
+  }catch(e){ if(e.status===401){ signOut(); toast("Your session expired. Please sign in again."); } else S.sync="error"; }
+  syncing=false; updateSyncUI();
+  if(syncAgain){ syncAgain=false; scheduleSync(); }
+}
+function updateSyncUI(){
+  const el=$("#sync-state"); if(!el) return;
+  el.textContent={idle:"Not synced yet",pending:"Waiting to sync...",syncing:"Syncing...",ok:"Synced"+(S.lastSync?" at "+new Date(S.lastSync).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"}):""),error:"Couldn't sync. Will retry on your next change."}[S.sync]||"";
+}
+function updateAuthNav(){
+  const a=$("#acct-link"); if(!a) return;
+  a.textContent=S.auth?(S.auth.user.name||"Account"):"Sign in";
+}
+function signOut(){ S.auth=null; store.del("ff:auth"); S.sync="idle"; updateAuthNav(); if(S.route==="/account") render(false); }
+async function authSubmit(form){
+  const f=new FormData(form), signup=S.authMode==="up";
+  S.authBusy=true; S.authErr=""; render(false);
+  try{
+    const r=await api(signup?"/api/signup":"/api/login",{method:"POST",noAuth:true,body:{email:f.get("email"),password:f.get("password"),name:f.get("name")||undefined}});
+    S.auth={token:r.token,user:r.user}; store.set("ff:auth",S.auth); updateAuthNav();
+    S.authBusy=false; render(false); toast(signup?"Account created":"Signed in");
+    await syncNow();
+  }catch(e){ S.authBusy=false; S.authErr=e.message; render(false); const el=$("#auth-err"); if(el) el.focus(); }
+}
+
+/* ----- optional real posters (only when the site has a TMDB key) ----- */
+S.tm=store.get("ff:tmdb",{}); if(!S.tm||typeof S.tm!=="object") S.tm={};
+let tmOff=false, tmBusy=false;
+function applyPoster(el){
+  const d=S.tm[idOf({title:el.dataset.t,year:+el.dataset.y||null})];
+  if(!d||!d.p||el.querySelector("img")) return;
+  const img=document.createElement("img"); img.src=d.p; img.alt=""; img.loading="lazy"; img.decoding="async";
+  img.onerror=function(){ img.remove(); };
+  el.appendChild(img); el.classList.add("real");
+}
+const posterKey=el=>idOf({title:el.dataset.t,year:+el.dataset.y||null});
+async function enhancePosters(){
+  const all=()=>[].slice.call(document.querySelectorAll(".poster[data-t]"));
+  all().forEach(applyPoster);
+  if(tmOff||tmBusy) return;
+  tmBusy=true;
+  try{
+    for(let guard=0;guard<60;guard++){
+      const el=all().find(e=>S.tm[posterKey(e)]===undefined);
+      if(!el) break;
+      let r; try{ r=await api("/api/tmdb?title="+encodeURIComponent(el.dataset.t)+(el.dataset.y?"&year="+el.dataset.y:"")+"&type="+el.dataset.k); }catch(e){ tmOff=true; break; }
+      if(r.enabled===false){ tmOff=true; break; }
+      S.tm[posterKey(el)]=r.found?{p:r.poster||""}:{p:""};
+      const keys=Object.keys(S.tm); if(keys.length>400) delete S.tm[keys[0]];
+      store.set("ff:tmdb",S.tm);
+      all().forEach(applyPoster);
+    }
+  }finally{ tmBusy=false; }
+}
+
+/* ----- dialogs ----- */
+const dlg=$("#dlg");
+function openDlg(html){ dlg.innerHTML=html; if(!dlg.open) dlg.showModal(); const f=dlg.querySelector("[autofocus]")||dlg.querySelector("input,textarea,button"); if(f) f.focus(); }
+function closeDlg(){ if(dlg.open) dlg.close(); }
+const starLabel=r=>r?stars(r)+" ("+r+" of 5)":"No rating";
+function logDialog(it,entry){
+  const e=entry||{date:todayStr(),rating:0,liked:false,rewatch:!!lastEntry(it),review:""};
+  openDlg('<form id="log-form" data-id="'+esc(idOf(it))+'" data-eid="'+esc(entry?entry.id:"")+'">'
+    +'<h2 class="dlg-t">'+(entry?"Edit log":"Log a watch")+'</h2>'
+    +'<p class="dlg-sub">'+esc(it.title)+(it.year?" ("+it.year+")":"")+'</p>'
+    +'<label class="fld"><span>Watched on</span><input type="date" name="date" required max="'+todayStr()+'" value="'+esc(e.date)+'"></label>'
+    +'<label class="fld"><span>Rating: <b id="rate-out">'+esc(starLabel(e.rating))+'</b></span><input type="range" name="rating" min="0" max="5" step="0.5" value="'+e.rating+'"></label>'
+    +'<div class="chk-row"><label class="chk"><input type="checkbox" name="liked"'+(e.liked?" checked":"")+'> Like</label>'
+    +'<label class="chk"><input type="checkbox" name="rewatch"'+(e.rewatch?" checked":"")+'> Rewatch</label></div>'
+    +'<label class="fld"><span>Review (optional)</span><textarea name="review" rows="4" maxlength="2000">'+esc(e.review)+'</textarea></label>'
+    +'<div class="row"><button type="submit" class="btn btn-accent">Save</button><button type="button" class="btn" data-action="dlg-close">Cancel</button></div></form>');
+}
+function listDialog(it){
+  const inList=l=>l.items.some(x=>idOf(x)===idOf(it));
+  openDlg('<div id="list-dlg" data-id="'+esc(idOf(it))+'"><h2 class="dlg-t">Add to a list</h2><p class="dlg-sub">'+esc(it.title)+(it.year?" ("+it.year+")":"")+'</p>'
+    +(S.lib.lists.length?'<ul class="pick">'+S.lib.lists.map(l=>'<li><label class="chk"><input type="checkbox" data-list="'+esc(l.id)+'"'+(inList(l)?" checked":"")+'> '+esc(l.name)+' <span class="muted">('+l.items.length+')</span></label></li>').join("")+'</ul>':'<p class="muted">You have no lists yet. Make your first one below.</p>')
+    +'<form id="quick-list" class="inline-form"><label class="sr-only" for="ql-name">New list name</label><input id="ql-name" name="name" maxlength="80" placeholder="New list name" required><button class="btn btn-sm" type="submit">Create and add</button></form>'
+    +'<div class="row"><button type="button" class="btn btn-accent" data-action="dlg-close" autofocus>Done</button></div></div>');
+}
+function listEditDialog(l){
+  openDlg('<form id="list-form" data-lid="'+esc(l?l.id:"")+'"><h2 class="dlg-t">'+(l?"Edit list":"New list")+'</h2>'
+    +'<label class="fld"><span>Name</span><input name="name" required maxlength="80" value="'+esc(l?l.name:"")+'"></label>'
+    +'<label class="fld"><span>Description (optional)</span><textarea name="desc" rows="3" maxlength="300">'+esc(l?l.desc:"")+'</textarea></label>'
+    +'<div class="row"><button class="btn btn-accent" type="submit">Save</button><button type="button" class="btn" data-action="dlg-close">Cancel</button></div></form>');
+}
+
+/* ----- shared bits for rows ----- */
+function miniPoster(it){
+  const id=idOf(it), ch=(it.title.replace(/^(the|a|an)\s+/i,"").match(/[A-Za-z0-9]/)||["?"])[0].toUpperCase();
+  return '<div class="poster mini" data-t="'+esc(it.title)+'" data-y="'+(it.year||"")+'" data-k="'+it.type+'" aria-hidden="true">'+posterSVG(id)+'<span class="poster-i">'+esc(ch)+'</span></div>';
+}
+const monthKey=d=>d?d.slice(0,7):"0000-00";
+const monthName=k=>{ if(k==="0000-00") return "No date"; const [y,m]=k.split("-"); try{return new Date(+y,+m-1,1).toLocaleString("en",{month:"long",year:"numeric"})}catch(e){return k} };
+
+/* ----- Diary ----- */
+function entryHTML(e){
+  const id=idOf(e);
+  return '<li class="entry">'+miniPoster(e)+'<div><h3 class="card-title">'+esc(e.title)+(e.year?' <span class="muted yr">'+e.year+'</span>':'')+'</h3>'
+    +'<div class="tags">'+(e.date?'<span class="tag k">'+esc(e.date)+'</span>':'')+(e.rating?'<span class="tag k" aria-label="Rated '+e.rating+' of 5"><span aria-hidden="true">'+stars(e.rating)+'</span></span>':'')
+    +(e.liked?'<span class="tag k">♥ Liked</span>':'')+(e.rewatch?'<span class="tag">Rewatch</span>':'')+(e.type==="tv"?'<span class="tag">TV</span>':'')+'</div>'
+    +(e.review?'<p class="why">'+esc(e.review)+'</p>':'')
+    +'<div class="actions"><button type="button" class="act" data-action="edit-entry" data-eid="'+esc(e.id)+'">Edit</button>'
+    +'<button type="button" class="act" data-action="addlist" data-id="'+esc(id)+'">List</button>'
+    +'<button type="button" class="act rm" data-action="del-entry" data-eid="'+esc(e.id)+'">Delete</button></div></div></li>';
+}
+function diaryHTML(){
+  const rows=S.lib.diary.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")||b.u-a.u);
+  const head='<div class="res-head"><div><h1 class="h1" id="h1" tabindex="-1" style="margin-bottom:.4rem">Diary</h1><p class="res-sub">'+rows.length+' log'+(rows.length===1?"":"s")+'. '+(S.auth?'Synced to your account.':'Stored in this browser. <a href="#/account" data-nav="/account">Sign in</a> to sync.')+'</p></div>'
+    +(rows.length?'<div class="res-actions"><button type="button" class="btn btn-sm" data-action="export-csv">Export CSV</button></div>':'')+'</div>';
+  if(!rows.length) return '<section class="page wrap">'+head+'<div class="empty"><p>Nothing logged yet. Use <b>Log</b> on any film in your results to record what you watched, rate it and write a short review.</p><button type="button" class="btn btn-accent" data-action="go" data-to="/">Find something to watch</button></div></section>';
+  let out="", cur="";
+  rows.forEach(e=>{
+    const k=monthKey(e.date);
+    if(k!==cur){ if(cur) out+='</ul>'; cur=k; out+='<h2 class="h2 mh">'+esc(monthName(k))+'</h2><ul class="entries">'; }
+    out+=entryHTML(e);
+  });
+  return '<section class="page wrap">'+head+out+'</ul></section>';
+}
+
+/* ----- Lists ----- */
+function listHTML(l){
+  const open=S.openLists[l.id]?" open":"";
+  return '<details class="lst" data-lid="'+esc(l.id)+'"'+open+'><summary><span class="lst-n">'+esc(l.name)+'</span> <span class="muted">'+l.items.length+' film'+(l.items.length===1?"":"s")+'</span></summary>'
+    +(l.desc?'<p class="muted lst-d">'+esc(l.desc)+'</p>':'')
+    +(l.items.length?'<ol class="lst-items">'+l.items.map((it,i)=>'<li>'+miniPoster(it)+'<div class="lst-t"><b>'+esc(it.title)+'</b>'+(it.year?' <span class="muted">'+it.year+'</span>':'')+'</div>'
+      +'<div class="actions"><button type="button" class="act" data-action="li-up" data-lid="'+esc(l.id)+'" data-i="'+i+'" aria-label="Move '+esc(it.title)+' up"'+(i===0?" disabled":"")+'>↑</button>'
+      +'<button type="button" class="act" data-action="li-down" data-lid="'+esc(l.id)+'" data-i="'+i+'" aria-label="Move '+esc(it.title)+' down"'+(i===l.items.length-1?" disabled":"")+'>↓</button>'
+      +'<button type="button" class="act rm" data-action="li-rm" data-lid="'+esc(l.id)+'" data-i="'+i+'" aria-label="Remove '+esc(it.title)+' from list">Remove</button></div></li>').join("")+'</ol>':'<p class="muted">Empty. Use <b>List</b> on a film to add it here.</p>')
+    +'<div class="actions lst-a"><button type="button" class="act" data-action="list-edit" data-lid="'+esc(l.id)+'">Edit</button><button type="button" class="act" data-action="list-copy" data-lid="'+esc(l.id)+'">Copy</button><button type="button" class="act rm" data-action="list-del" data-lid="'+esc(l.id)+'">Delete list</button></div></details>';
+}
+function listsHTML(){
+  return '<section class="page wrap narrow"><div class="res-head"><div><h1 class="h1" id="h1" tabindex="-1" style="margin-bottom:.4rem">Lists</h1><p class="res-sub">Your own collections, like "Best of the 90s" or "Date night".</p></div>'
+    +'<div class="res-actions"><button type="button" class="btn btn-sm btn-accent" data-action="list-new">New list</button></div></div>'
+    +(S.lib.lists.length?S.lib.lists.map(listHTML).join(""):'<div class="empty"><p>No lists yet. Make one, then add films with the <b>List</b> button.</p><button type="button" class="btn btn-accent" data-action="list-new">Make a list</button></div>')+'</section>';
+}
+
+/* ----- Stats ----- */
+function barRows(pairs,max){
+  if(!pairs.length) return '<p class="muted">Not enough data yet.</p>';
+  const m=max||Math.max.apply(null,pairs.map(p=>p[1]))||1;
+  return '<ul class="bars">'+pairs.map(p=>'<li><span class="bl">'+esc(p[0])+'</span><span class="bt" role="img" aria-label="'+esc(p[0])+': '+p[1]+'"><i style="width:'+(p[1]?Math.max(2,Math.round(p[1]/m*100)):0)+'%"></i></span><span class="bn">'+p[1]+'</span></li>').join("")+'</ul>';
+}
+function statsHTML(){
+  const d=S.lib.diary, yr=String(new Date().getFullYear());
+  if(!d.length) return '<section class="page wrap"><h1 class="h1" id="h1" tabindex="-1">Stats</h1><div class="empty"><p>Log a few films in your diary and your stats will show up here.</p><button type="button" class="btn btn-accent" data-action="go" data-to="/">Find something to watch</button></div></section>';
+  const rated=d.filter(e=>e.rating), avg=rated.length?rated.reduce((s,e)=>s+e.rating,0)/rated.length:0;
+  const uniq=new Set(d.map(idOf)).size, thisYear=d.filter(e=>(e.date||"").slice(0,4)===yr).length;
+  const hist=[]; for(let r=0.5;r<=5;r+=0.5) hist.push([stars(r),rated.filter(e=>e.rating===r).length]);
+  const g={}; d.forEach(e=>e.genres.forEach(x=>{g[x]=(g[x]||0)+1;}));
+  const genres=Object.keys(g).sort((a,b)=>g[b]-g[a]).slice(0,8).map(k=>[k,g[k]]);
+  const dec={}; d.forEach(e=>{ if(e.year){ const k=Math.floor(e.year/10)*10+"s"; dec[k]=(dec[k]||0)+1; } });
+  const decades=Object.keys(dec).sort().map(k=>[k,dec[k]]);
+  const months=[]; for(let m=1;m<=12;m++){ const k=yr+"-"+String(m).padStart(2,"0"); months.push([monthName(k).split(" ")[0].slice(0,3),d.filter(e=>monthKey(e.date)===k).length]); }
+  const top=rated.filter(e=>e.rating>=4.5).sort((a,b)=>b.rating-a.rating||b.u-a.u).slice(0,6);
+  const stat=(n,l)=>'<div class="stat"><div class="stat-n">'+n+'</div><div class="stat-l">'+l+'</div></div>';
+  return '<section class="page wrap"><h1 class="h1" id="h1" tabindex="-1">Stats</h1>'
+    +'<div class="stats">'+stat(d.length,"logs")+stat(uniq,"different titles")+stat(thisYear,"in "+yr)+stat(rated.length?avg.toFixed(2):"-","average rating")+stat(d.filter(e=>e.liked).length,"liked")+stat(S.watch.length,"on watchlist")+'</div>'
+    +'<div class="stat-grid"><div><h2 class="h2">Ratings</h2>'+barRows(hist)+'</div><div><h2 class="h2">Top genres</h2>'+barRows(genres)+'</div>'
+    +'<div><h2 class="h2">By decade</h2>'+barRows(decades)+'</div><div><h2 class="h2">'+yr+' by month</h2>'+barRows(months)+'</div></div>'
+    +(top.length?'<h2 class="h2">Your favourites</h2><ul class="fav">'+top.map(e=>'<li><b>'+esc(e.title)+'</b> '+(e.year?'<span class="muted">'+e.year+'</span> ':'')+'<span>'+stars(e.rating)+'</span></li>').join("")+'</ul>':'')+'</section>';
+}
+
+/* ----- Account + your data ----- */
+function accountHTML(){
+  const syncBox=S.auth
+    ?'<div class="panel"><p>Signed in as <b>'+esc(S.auth.user.email)+'</b>.</p><p class="muted" id="sync-state" role="status"></p>'
+      +'<div class="row"><button type="button" class="btn btn-sm" data-action="sync-now">Sync now</button><button type="button" class="btn btn-sm" data-action="sign-out">Sign out</button></div></div>'
+    :'<form id="auth-form" class="panel" autocomplete="on"><div class="seg" role="group" aria-label="Sign in or create an account">'
+      +'<button type="button" class="seg-b" data-action="auth-mode" data-mode="in" aria-pressed="'+(S.authMode==="in")+'">Sign in</button><button type="button" class="seg-b" data-action="auth-mode" data-mode="up" aria-pressed="'+(S.authMode==="up")+'">Create account</button></div>'
+      +'<p class="muted">An account is optional. It syncs your diary, ratings, lists and watchlist across your devices.</p>'
+      +(S.authErr?'<p class="err" id="auth-err" tabindex="-1" role="alert">'+esc(S.authErr)+'</p>':'')
+      +(S.authMode==="up"?'<label class="fld"><span>Display name (optional)</span><input name="name" maxlength="40" autocomplete="nickname"></label>':'')
+      +'<label class="fld"><span>Email</span><input type="email" name="email" required autocomplete="email" maxlength="120"></label>'
+      +'<label class="fld"><span>Password'+(S.authMode==="up"?' (at least 8 characters)':'')+'</span><input type="password" name="password" required minlength="'+(S.authMode==="up"?8:1)+'" maxlength="200" autocomplete="'+(S.authMode==="up"?"new-password":"current-password")+'"></label>'
+      +'<button class="btn btn-accent" type="submit"'+(S.authBusy?" disabled":"")+'>'+(S.authBusy?"Please wait...":(S.authMode==="up"?"Create account":"Sign in"))+'</button></form>';
+  return '<section class="page wrap narrow"><h1 class="h1" id="h1" tabindex="-1">Account</h1>'+syncBox
+    +'<h2 class="h2">Your data</h2><p>Export everything as a backup, or bring in a diary from Letterboxd or another device.</p>'
+    +'<div class="row"><button type="button" class="btn btn-sm" data-action="export-json">Backup (JSON)</button><button type="button" class="btn btn-sm" data-action="export-csv">Diary (CSV)</button></div>'
+    +'<form id="import-form" class="inline-form imp"><label class="sr-only" for="imp-file">Choose a file to import</label><input id="imp-file" type="file" accept=".csv,.json,text/csv,application/json" required>'
+    +'<label class="sr-only" for="imp-into">Import into</label><select id="imp-into"><option value="diary">Diary</option><option value="watchlist">Watchlist</option></select><button class="btn btn-sm" type="submit">Import</button></form>'
+    +'<p class="muted">Accepts this app\'s JSON backup and Letterboxd CSV exports (diary.csv, ratings.csv, watched.csv, watchlist.csv).</p>'
+    +(S.auth?'<h2 class="h2">Delete account</h2><p>Removes your account and synced data from the server. Data on this device stays until you clear it.</p><button type="button" class="btn btn-sm" data-action="del-account">Delete my account</button>':'')+'</section>';
+}
+
+/* ----- CSV + backup ----- */
+function csvCell(v){ v=String(v==null?"":v); if(/^[=+\-@\t\r]/.test(v)) v="'"+v; return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }
+function toCSV(rows){ return rows.map(r=>r.map(csvCell).join(",")).join("\r\n")+"\r\n"; }
+function parseCSV(text){
+  const rows=[]; let row=[], cell="", q=false;
+  text=String(text).replace(/^﻿/,"");
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(q){ if(c==='"'){ if(text[i+1]==='"'){ cell+='"'; i++; } else q=false; } else cell+=c; }
+    else if(c==='"') q=true;
+    else if(c===","){ row.push(cell); cell=""; }
+    else if(c==="\n"||c==="\r"){ if(c==="\r"&&text[i+1]==="\n") i++; row.push(cell); cell=""; if(row.length>1||row[0]!=="") rows.push(row); row=[]; if(rows.length>6000) break; }
+    else cell+=c;
+  }
+  if(cell!==""||row.length){ row.push(cell); rows.push(row); }
+  return rows;
+}
+function download(name,text,type){
+  const url=URL.createObjectURL(new Blob([text],{type:type+";charset=utf-8"}));
+  const a=document.createElement("a"); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+}
+function exportCSV(){
+  const rows=[["Title","Year","Rating","WatchedDate","Rewatch","Liked","Review"]].concat(S.lib.diary.slice().sort((a,b)=>(a.date||"").localeCompare(b.date||"")).map(e=>[e.title,e.year||"",e.rating||"",e.date,e.rewatch?"true":"false",e.liked?"true":"false",e.review]));
+  download("filmfinder-diary.csv",toCSV(rows),"text/csv"); toast("Diary exported");
+}
+function exportJSON(){
+  download("filmfinder-backup.json",JSON.stringify({app:"filmfinder",version:1,exportedAt:new Date().toISOString(),diary:S.lib.diary,lists:S.lib.lists,watch:S.watch},null,1),"application/json"); toast("Backup saved");
+}
+function importText(text,into){
+  const t=text.trim(); let added=0;
+  const addEntry=(o)=>{
+    if(!o.title) return;
+    if(S.lib.diary.some(e=>idOf(e)===idOf(o)&&e.date===o.date&&(e.date||e.rating===o.rating))) return;
+    S.lib.diary.unshift({id:newId("d_"),title:String(o.title).slice(0,90),year:o.year||null,type:o.type==="tv"?"tv":"movie",genres:o.genres||[],rating:o.rating||0,liked:!!o.liked,rewatch:!!o.rewatch,review:String(o.review||"").slice(0,2000),date:o.date||"",u:Date.now()}); added++;
+  };
+  const addWatch=(o)=>{
+    if(!o.title||S.watch.some(w=>idOf(w)===idOf(o))) return;
+    S.watch.unshift({title:String(o.title).slice(0,90),year:o.year||null,type:o.type==="tv"?"tv":"movie",genres:o.genres||[],why:o.why||"",match:o.match||70,u:Date.now()}); added++;
+  };
+  if(t[0]==="{"){
+    const j=JSON.parse(t), c=cleanLib({diary:j.diary,lists:j.lists});
+    c.diary.forEach(e=>{ if(!S.lib.diary.some(x=>x.id===e.id)){ S.lib.diary.push(e); added++; } });
+    c.lists.forEach(l=>{ if(!S.lib.lists.some(x=>x.id===l.id)){ S.lib.lists.push(l); added++; } });
+    cleanStored(j.watch).forEach(w=>{ if(!S.watch.some(x=>idOf(x)===idOf(w))){ S.watch.push(w); added++; } });
+  } else {
+    const rows=parseCSV(t); if(rows.length<2) throw new Error("That file has no rows.");
+    const h=rows[0].map(x=>x.trim().toLowerCase().replace(/[\s_]/g,"")), col=n=>h.indexOf(n);
+    const iN=col("name")>-1?col("name"):col("title"), iY=col("year");
+    if(iN<0) throw new Error("Couldn't find a Name or Title column.");
+    const iR=col("rating"), iW=col("watcheddate"), iD=col("date"), iRe=col("rewatch"), iRv=col("review"), iL=col("liked");
+    rows.slice(1,5001).forEach(r=>{
+      const title=(r[iN]||"").trim(), y=parseInt(r[iY],10), rt=parseFloat(r[iR]);
+      const o={title,year:y>1880&&y<2100?y:null};
+      if(into==="watchlist") return addWatch(o);
+      const dt=((iW>-1&&r[iW])||(iD>-1&&r[iD])||"").trim();
+      o.date=/^\d{4}-\d{2}-\d{2}$/.test(dt)?dt:"";
+      o.rating=rt>0?Math.min(5,Math.round(rt*2)/2):0;
+      o.rewatch=iRe>-1&&/^(yes|true|1)$/i.test((r[iRe]||"").trim());
+      o.liked=iL>-1&&/^(yes|true|1)$/i.test((r[iL]||"").trim());
+      o.review=iRv>-1?r[iRv]||"":"";
+      addEntry(o);
+    });
+  }
+  store.set("ff:watchlist",S.watch); updateCount(); lib();
+  return added;
+}
+
+/* ----- actions ----- */
+function toggleListItem(lid,id,on){
+  const l=S.lib.lists.find(x=>x.id===lid), it=findAny(id); if(!l||!it) return;
+  const i=l.items.findIndex(x=>idOf(x)===id);
+  if(on&&i<0){ if(l.items.length>=200){ toast("A list can hold up to 200 films."); return; } l.items.push(slim(it)); }
+  if(!on&&i>-1) l.items.splice(i,1);
+  l.u=Date.now(); lib();
+}
+function extraAction(b){
+  const A=b.dataset.action, id=b.dataset.id;
+  switch(A){
+    case "dlg-close": closeDlg(); break;
+    case "log": { const it=findAny(id); if(it) logDialog(it,null); break; }
+    case "edit-entry": { const e=S.lib.diary.find(x=>x.id===b.dataset.eid); if(e) logDialog(e,e); break; }
+    case "del-entry": { const e=S.lib.diary.find(x=>x.id===b.dataset.eid); if(!e) break;
+      armed(b,"Click again to confirm",function(){ S.lib.diary=S.lib.diary.filter(x=>x.id!==e.id); S.lib.del[e.id]=Date.now(); lib(); render(false); toast("Log deleted"); }); break; }
+    case "addlist": { const it=findAny(id); if(it) listDialog(it); break; }
+    case "list-new": listEditDialog(null); break;
+    case "list-edit": { const l=S.lib.lists.find(x=>x.id===b.dataset.lid); if(l) listEditDialog(l); break; }
+    case "list-copy": { const l=S.lib.lists.find(x=>x.id===b.dataset.lid); if(l) doCopy(l.name,l.items.length?l.items:[]); break; }
+    case "list-del": { const l=S.lib.lists.find(x=>x.id===b.dataset.lid); if(!l) break;
+      armed(b,"Click again to confirm",function(){ S.lib.lists=S.lib.lists.filter(x=>x.id!==l.id); S.lib.del[l.id]=Date.now(); lib(); render(false); toast("List deleted"); }); break; }
+    case "li-rm": case "li-up": case "li-down": {
+      const l=S.lib.lists.find(x=>x.id===b.dataset.lid), i=+b.dataset.i; if(!l||!(i>=0&&i<l.items.length)) break;
+      if(A==="li-rm") l.items.splice(i,1);
+      else { const j=A==="li-up"?i-1:i+1; if(j<0||j>=l.items.length) break; const t=l.items[i]; l.items[i]=l.items[j]; l.items[j]=t; }
+      l.u=Date.now(); S.openLists[l.id]=true; lib(); render(false); break;
+    }
+    case "auth-mode": S.authMode=b.dataset.mode==="up"?"up":"in"; S.authErr=""; render(false); break;
+    case "sign-out": signOut(); toast("Signed out. Your data stays on this device."); break;
+    case "sync-now": syncNow(); break;
+    case "export-csv": exportCSV(); break;
+    case "export-json": exportJSON(); break;
+    case "del-account": armed(b,"Click again to confirm",async function(){
+      try{ await api("/api/account",{method:"DELETE"}); signOut(); toast("Account deleted"); }catch(e){ toast(e.message); } }); break;
+  }
+}
+document.addEventListener("submit",function(e){
+  const f=e.target; if(!f||!f.id) return;
+  if(f.id==="log-form"){
+    e.preventDefault();
+    const it=findAny(f.dataset.id), fd=new FormData(f); if(!it) return;
+    const ent={id:f.dataset.eid||newId("d_"),title:it.title,year:it.year||null,type:it.type,genres:(it.genres||[]).slice(0,3),
+      rating:Math.min(5,Math.max(0,Math.round(parseFloat(fd.get("rating"))*2)/2||0)),liked:fd.get("liked")==="on",rewatch:fd.get("rewatch")==="on",
+      review:String(fd.get("review")||"").trim().slice(0,2000),date:/^\d{4}-\d{2}-\d{2}$/.test(fd.get("date"))?fd.get("date"):todayStr(),u:Date.now()};
+    const i=S.lib.diary.findIndex(x=>x.id===ent.id);
+    if(i>-1) S.lib.diary[i]=ent; else S.lib.diary.unshift(ent);
+    lib(); closeDlg(); toast("Logged “"+it.title+"”"); refreshDom();
+  } else if(f.id==="quick-list"){
+    e.preventDefault();
+    const name=new FormData(f).get("name").toString().trim(), id=$("#list-dlg").dataset.id; if(!name) return;
+    if(S.lib.lists.length>=100){ toast("You can have up to 100 lists."); return; }
+    const l={id:newId("l_"),name:name.slice(0,80),desc:"",items:[],u:Date.now()}; S.lib.lists.unshift(l);
+    toggleListItem(l.id,id,true); const it=findAny(id); if(it) listDialog(it); toast("Added to “"+l.name+"”"); refreshDom();
+  } else if(f.id==="list-form"){
+    e.preventDefault();
+    const fd=new FormData(f), name=String(fd.get("name")||"").trim().slice(0,80); if(!name) return;
+    let l=S.lib.lists.find(x=>x.id===f.dataset.lid);
+    if(l){ l.name=name; l.desc=String(fd.get("desc")||"").trim().slice(0,300); l.u=Date.now(); }
+    else { if(S.lib.lists.length>=100){ toast("You can have up to 100 lists."); return; } l={id:newId("l_"),name,desc:String(fd.get("desc")||"").trim().slice(0,300),items:[],u:Date.now()}; S.lib.lists.unshift(l); S.openLists[l.id]=true; }
+    lib(); closeDlg(); render(false);
+  } else if(f.id==="auth-form"){ e.preventDefault(); authSubmit(f); }
+  else if(f.id==="import-form"){
+    e.preventDefault();
+    const file=$("#imp-file").files[0]; if(!file) return;
+    if(file.size>3e6){ toast("That file is too big (3 MB max)."); return; }
+    const into=$("#imp-into").value, rd=new FileReader();
+    rd.onload=function(){ try{ const n=importText(String(rd.result),into); toast(n?"Imported "+n+" item"+(n===1?"":"s"):"Nothing new to import"); f.reset(); }catch(er){ toast("Couldn't import: "+er.message); } };
+    rd.onerror=function(){ toast("Couldn't read that file."); };
+    rd.readAsText(file);
+  }
+});
+document.addEventListener("input",function(e){
+  if(e.target&&e.target.name==="rating"&&e.target.form&&e.target.form.id==="log-form"){ const o=$("#rate-out"); if(o) o.textContent=starLabel(parseFloat(e.target.value)||0); }
+});
+document.addEventListener("change",function(e){
+  const t=e.target;
+  if(t&&t.dataset&&t.dataset.list){ const w=$("#list-dlg"); if(w) toggleListItem(t.dataset.list,w.dataset.id,t.checked); refreshDom(); }
+});
+document.addEventListener("toggle",function(e){
+  const d=e.target; if(d&&d.classList&&d.classList.contains("lst")) S.openLists[d.dataset.lid]=d.open;
+},true);
+dlg.addEventListener("click",function(e){ if(e.target===dlg) closeDlg(); });
+/* After a change made in a dialog, keep the page behind it current without stealing focus. */
+function refreshDom(){
+  if(S.route==="/diary"||S.route==="/lists"||S.route==="/stats"||S.route==="/watchlist") render(false);
+  else { renderResults(); enhancePosters(); }
+}
+
 /* ---------- boot ---------- */
 (function(){
   const p=(location.hash||"#/").slice(1)||"/";
   S.route=ROUTES[p]?p:"/";
   updateThemeBtn();
   render(false);
+  if(S.auth) syncNow();
   getSample().then(function(fn){ S.ai=!!fn; updateStatus(); });
 })();
 })();
