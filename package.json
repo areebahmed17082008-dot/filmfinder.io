@@ -1,0 +1,14 @@
+{
+  "name": "filmfinder",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FilmFinder - movie discovery with a Letterboxd-style diary, ratings and lists.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx netlify-cli dev",
+    "test": "node netlify/functions/api.test.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
